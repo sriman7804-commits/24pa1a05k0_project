@@ -1,0 +1,142 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+/* Glass Card */
+.container {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Header */
+header h1 {
+  font-size: 24px;
+}
+header p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+/* Choices */
+.choices {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.choice {
+  flex: 1;
+  margin: 5px;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.choice span {
+  font-size: 12px;
+}
+
+.choice:hover {
+  transform: scale(1.1);
+  background: rgba(255,255,255,0.3);
+}
+
+.choice:active {
+  transform: scale(0.95);
+}
+
+/* Selected */
+.choice.selected {
+  box-shadow: 0 0 15px #fff;
+}
+
+/* Result */
+.result {
+  margin: 20px 0;
+}
+
+.icons {
+  display: flex;
+  justify-content: space-around;
+  font-size: 30px;
+}
+
+#status {
+  margin-top: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Scoreboard */
+.scoreboard {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.15);
+}
+
+.card h2 {
+  font-size: 24px;
+}
+
+/* Reset Button */
+#reset {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  color: #333;
+  transition: 0.3s;
+}
+
+#reset:hover {
+  transform: scale(1.1);
+}
+
+/* Result Colors */
+.win { color: #4caf50; }
+.lose { color: #f44336; }
+.draw { color: #ffc107; }
+
+/* Responsive */
+@media (max-width: 400px) {
+  .choice {
+    font-size: 20px;
+    padding: 10px;
+  }
+}
